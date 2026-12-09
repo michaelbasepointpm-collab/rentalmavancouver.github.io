@@ -21,7 +21,6 @@
     { num: 571, rent: 2041, videoId: "8hyo_6ry4wU", flexible: true, promo: true },
     { num: 351, rent: 2020, videoId: "xNEewx8bYEs", videoSimilar: true, flexible: true, promo: true },
     { num: 270, rent: 1995, videoId: "5Xid7jBf9SY", videoSimilar: true, flexible: true, promo: true },
-    { num: 361, rent: 1950, videoId: "MOkXb2JNf2o", flexible: true, promo: true },
     { num: 554, rent: 1688, videoId: "ZSlyZIl-bqQ", notes: [{ text: "12-month lease" }] }
   ];
 
